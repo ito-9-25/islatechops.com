@@ -1,0 +1,74 @@
+# IslaTechOps
+
+> Modern tech studio in Puerto Rico. Websites, branding, and automation for businesses ready to grow. Engineering-backed, bilingual (EN/ES), fast execution.
+
+IslaTechOps is a lean, engineering-backed tech studio based in Puerto Rico. We build modern websites, branding systems, AI automations, WhatsApp bots, APIs, portfolio sites, and provide technical consulting. We serve small businesses, creators, and entrepreneurs across Puerto Rico, the United States, and Latin America.
+
+## Services
+
+- Modern Websites: Fast, mobile-ready sites built to convert visitors into customers. Landing pages, business sites, and full web applications.
+- Branding & Visual Identity: Logo direction, color systems, and visual identity that makes your business look established from day one.
+- Portfolio & CV Websites: Personal sites and digital resumes that showcase your work and make the right impression.
+- AI Automation & WhatsApp Bots: Support and quote workflows prepare drafts for human review. WhatsApp bots, automated workflows, and AI tools that handle repetitive tasks so you can focus on growing.
+- APIs & Integrations: Clean APIs and backend services that connect forms, payments, internal tools, and power automations.
+- Technical Consulting and AI Cost Control: AI access management, spend tracking, and alerts or limits where supported. Architecture advice, system reviews, and strategic guidance from engineers who have built production systems.
+
+## Website pricing (USD)
+
+- Basic presence at $75 launch price: a mobile-ready template page with business details, hours, WhatsApp and one revision. Client supplies text and photos.
+- Landing Pro at $99: a landing page with menu or services, photo gallery, contact information and a brand-customized template.
+- Business sites from $199: multiple pages, design tailored to the brand, and a contact form; additional functionality by quote.
+- Catalogs, bookings, and AI automations are quoted separately. Domain and hosting are separate.
+- Details: https://islatechops.com/#pricing
+
+## Email marketing & automation (USD)
+
+- Email automation setup from $249 one time: sign-up forms, welcome emails, abandoned cart recovery, and post-purchase follow-up.
+- Monthly email marketing from $199/month: two designed campaigns, audience segmentation, and a performance report.
+- Custom retention plan by quote: SMS, additional campaigns, Shopify/Klaviyo integration, and ongoing optimization.
+- Platform fees separate; applicable consent and client approval required. No revenue guarantee.
+- Details: https://islatechops.com/#email-marketing
+
+## Who We Help
+
+- Small Businesses: Websites, brand identity, social media campaigns, business automation.
+- Creators & Entrepreneurs: Portfolio sites, personal branding, campaign design, AI-powered tools.
+- Puerto Rico: Bilingual websites (EN/ES), local business branding, social media for the island market.
+
+## Key Facts
+
+- Location: Puerto Rico (serving PR, US, and Latin America)
+- Languages: English, Spanish (fully bilingual; Spanish version at https://islatechops.com/?lang=es)
+- Focus: Fast execution, clean design, practical technology
+- Background: Advanced engineering training from Mayaguez, Puerto Rico
+- Positioning: Small studio with senior engineering standards
+- Contact: support@islatechops.com
+- Website: https://islatechops.com
+- Instagram: https://instagram.com/islatechops
+
+## Process
+
+1. Talk: Listen, understand goals, scope a realistic plan.
+2. Design: Map architecture and user flow before writing code.
+3. Build: Focused cycles, constant updates, working software at every step.
+4. Launch: Deploy, hand off cleanly, stay available to iterate.
+
+## FAQ
+
+- What does IslaTechOps do? We build websites, branding, AI automations, WhatsApp bots, and APIs for small businesses, creators, and entrepreneurs. We also offer technical consulting.
+- Where is IslaTechOps located? Based in Puerto Rico, working with clients across the island, the United States, and Latin America.
+- Do you work in English and Spanish? Yes, the studio is fully bilingual.
+- How fast can you deliver? Focused cycles, no bloated timelines. Simple sites launch in days to weeks, not months.
+- How do we get started? Email support@islatechops.com with what you need.
+
+## Tech Stack
+
+SvelteKit, Tailwind CSS, Node.js, Golang, REST APIs, WhatsApp Business API, AI integrations.
+
+## Resources
+
+- [Full context for LLMs](https://islatechops.com/llms-full.txt): Extended company background, detailed service descriptions, and differentiators.
+- [Spanish catalog](https://islatechops.com/)
+- [English catalog](https://islatechops.com/en/)
+- [Local business plans and florist example](https://islatechops.com/local/)
+- [Sitemap](https://islatechops.com/sitemap.xml): All indexed URLs.

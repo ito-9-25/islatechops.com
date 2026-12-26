@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0B1F33" />
+  <meta name="color-scheme" content="light" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon"             type="image/png" sizes="32x32" href="/logo-icon.png" />
+  <link rel="icon"             type="image/png" sizes="16x16" href="/logo-icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180"                href="/logo-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" /></noscript>
+  <script>
+    // Preserve bookmarks using the original language query parameter.
+    (function () {
+      var url = new URL(location.href);
+      if (url.pathname !== '/' && url.pathname !== '/en/') return;
+      var locale = url.searchParams.get('lang');
+      if (!locale && url.pathname === '/') {
+        try { locale = localStorage.getItem('ito-lang-v2'); } catch {}
+      }
+      if (locale !== 'en' && locale !== 'es') return;
+      try { localStorage.setItem('ito-lang-v2', locale); } catch {}
+      url.pathname = locale === 'en' ? '/en/' : '/';
+      url.searchParams.delete('lang');
+      if (url.href !== location.href) location.replace(url.href);
+    })();
+  </script>
+  <link href="/_app/immutable/entry/start.ConYakgE.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Tajvzt7p.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BsZcFK3o.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Dwxryq6E.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/tHTNYwX3.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.BCfhGhlY.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.DAkcbJCe.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DpnpcW2u.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BwwTSQTm.js" rel="modulepreload">
+		
+		<link href="/_app/immutable/assets/0.DDHxc8SW.css" rel="stylesheet">
+  
+</head>
+<body data-sveltekit-preload-data="hover" class="antialiased">
+  <div>
+			<script>
+				{
+					__sveltekit_zmeslb = {
+						base: "",
+						version: "1798263190354"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/_app/immutable/entry/start.ConYakgE.js").then(async (kit) => {
+						kit.init(__sveltekit_zmeslb);
+						const app = await import("/_app/immutable/entry/app.BCfhGhlY.js");
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+</body>
+</html>
